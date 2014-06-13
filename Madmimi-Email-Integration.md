@@ -34,7 +34,7 @@ class EmailMailingListProvider:
 And then we have our specific provider, MadMimi:
 
 ```
-class MadMimi:
+class MadMimi(EmailMailingListProvider):
   def subscribe(email_addr):
      ... actually do stuff ...
   def unsubscribe(email_addr):
