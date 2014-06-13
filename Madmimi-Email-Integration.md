@@ -60,7 +60,7 @@ for attendee in attendees_to_check:
             MailingListSubscription.objects.create(mailing_list=mailing_list, attendee=attendee)
 ```
 
-Hopefully that makes sense.
+Hopefully that makes sense.  The idea is that different events could enable/disable subscriptions simply by having the correct rows in their tables.  So there's code to define what people should go in the "volunteer" mailing list, but if there's not a row with the ident "volunteer" then no one will be subscribed to it.  So MAGFest might have that list, but MAGStock might not.
 
 ### Email list provider base class.  Something like:
 
