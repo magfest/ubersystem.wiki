@@ -16,10 +16,12 @@ note: we should only write Madmimi support, but other people might want to drop 
 note2: Dom: I think we should change the wording on the email checkbox to something like the following: **I would like to subscribe to the newsletter**.  This implies that when a user checks the box they are getting subscribed, and when they leave it blank, no action is taken.  **More importantly**, it implies that when they leave it blank it does NOT imply that uber will unsubscribe them.  I'd prefer to let our mailing list provider deal with the unsubscription process, which is easy enough.  On forms where attendees can edit/transfer their registrations, if the box was previously checked, we just don't display it. (Vicki: Perhaps to make it more user-friendly we can display the user's "unsubscribe" link at the bottom?)
 
 ## Implementation thoughts:
+
 ### New table/model called MailingList
 Holds the following columns:
 * ident (string uniquely identifying this mailing list, see description below)
 * provider (string identifying the mailing list provider, like "MadMimi")
+
 ### New table/model called MailingListSubscription
 Holds the following columns:
 * Attendee ID (foreign key)
