@@ -33,7 +33,8 @@ The idea is that we can put checker methods on the mailing list class that say f
 
 ```python
 class MailingList(MagModel):
-    ident = CharField(max_length=50)
+    ident    = CharField(max_length=50)
+    provider = CharField(max_length=50)
 
     @staticmethod
     def general(attendee):
