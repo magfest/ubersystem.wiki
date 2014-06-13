@@ -25,21 +25,21 @@ This table holds the current state of what we think
 
 ### Email list provider base class.  Something like:
 
-`
+```
 class EmailMailingListProvider:
   def subscribe(email_addr):
   def unsubscribe(email_addr):
-`
+```
 
 And then we have our specific provider, MadMimi:
 
-`
+```
 class MadMimi:
   def subscribe(email_addr):
      ... actually do stuff ...
   def unsubscribe(email_addr):
      ... actually do stuff ...
-`
+```
 
 ### Email Subscriber Daemon
 
