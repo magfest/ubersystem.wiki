@@ -11,6 +11,7 @@
     </script>
 
 ### Bower/Grunt install
+> Run the following
 sudo apt-get install npm
 cd ~/uber/sideboard/plugins/uber
 sudo npm install -g bower
