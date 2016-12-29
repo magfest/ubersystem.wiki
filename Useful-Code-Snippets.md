@@ -13,12 +13,12 @@
 ### Bower/Grunt install
 > Run the following
 
- sudo apt-get install npm
- cd ~/uber/sideboard/plugins/uber
- sudo npm install -g bower
- npm install grunt # Possibly unnecessary?
- sudo npm install -g grunt-cli
- sudo ln -s /usr/bin/nodejs /usr/bin/node
- bower install
- npm install grunt-bower-concat # Fails on Windows, see note below
- grunt
+    sudo apt-get install npm
+    cd ~/uber/sideboard/plugins/uber
+    sudo npm install -g bower
+    npm install grunt # Possibly unnecessary?
+    sudo npm install -g grunt-cli
+    sudo ln -s /usr/bin/nodejs /usr/bin/node
+    bower install
+    npm install grunt-bower-concat # Fails on Windows, see note below
+    grunt
