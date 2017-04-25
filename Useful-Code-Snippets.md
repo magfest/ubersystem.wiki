@@ -32,3 +32,6 @@ Once completed use `sep reset_uber_db` to drop all the database tables
 
 ### Turn off the Uber Daemon
 > Are you getting an error stating that Port 8282 is not free on 0.0.0.0? SSH into your vagrant instance and use the command `sudo supervisorctl stop all`
+
+### I have an error, what's going on?!
+Check the logs located at `/var/log/uber-app.log`
