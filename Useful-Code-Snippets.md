@@ -22,3 +22,10 @@
     bower install
     npm install grunt-bower-concat # Fails on Windows, see note below
     grunt
+
+### The Apply Node command
+> When upgrading Reggie the Registration system you can use the following sh file
+
+    uber/puppet/apply_node.sh localhost
+
+Once completed use `sep reset_uber_db` to drop all the database tables
