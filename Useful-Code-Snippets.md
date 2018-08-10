@@ -39,7 +39,7 @@ Ubersystem uses multiple layers of caching for static content. In order for chan
 #### Clearing NGINX Cache
 As root/sudo:
 
-    find /var/cache/nginx/* -type f | xargs rm
+    find /var/cache/nginx/**/* -type f | xargs rm
 
 #### Clearing CherryPy Cache
 If you're using supervisor to run uber_daemon, as root/sudo:
